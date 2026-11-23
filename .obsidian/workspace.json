@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "df8a65123dbd1376",
+        "id": "5bbc18c55a5bdff8",
         "type": "tabs",
         "children": [
           {
-            "id": "c2c21f227e5ad8b1",
+            "id": "606b69c433be0d49",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md",
+                "file": "TP 16 Reseau - ping hote VM_1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TP Reseau - ping hote VM_1"
+              "title": "TP 16 Reseau - ping hote VM_1"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md",
+                "file": "TP 16 Reseau - ping hote VM_1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md",
+                "file": "TP 16 Reseau - ping hote VM_1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md",
+                "file": "TP 16 Reseau - ping hote VM_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,9 +185,26 @@
       "daily-notes:Ouvrir la note quotidienne": false,
       "templates:Insérer le modèle": false,
       "command-palette:Ouvrir la palette de commandes": false,
-      "bases:Créer une nouvelle base": false
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c2c21f227e5ad8b1",
-  "lastOpenFiles": []
+  "active": "606b69c433be0d49",
+  "lastOpenFiles": [
+    "TP Reseau - ping hote VM_1.md",
+    "TP 16 Reseau - ping hote VM_1.md",
+    "Job 16/capture-10.png",
+    "Job 16/capture-09.png",
+    "Job 16/capture-08.png",
+    "Job 16/capture-07.png",
+    "Job 16/capture-06.png",
+    "Job 16/capture-05.png",
+    "Job 16/capture-04.png",
+    "Job 16/capture-03.png",
+    "Job 16/capture-02.png",
+    "Job 16/capture-01.png",
+    "Job 16",
+    "Sans titre.md",
+    "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md"
+  ]
 }
