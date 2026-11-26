@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Job 16/TP 16 Reseau - ping hote VM_1.md",
-                "mode": "source",
+                "file": "Job 23/TP Pare-feu - UFW sous Debian et Windows Defender.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TP 16 Reseau - ping hote VM_1"
+              "title": "TP Pare-feu - UFW sous Debian et Windows Defender"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "TP 16 Reseau - ping hote VM_1.md",
+                "file": "Job 23/TP Pare-feu - UFW sous Debian et Windows Defender.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,8 +174,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,20 +188,45 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6a0ac486e11651ec",
+  "active": "606b69c433be0d49",
   "lastOpenFiles": [
-    "TP Reseau - ping hote VM_1.md",
-    "Job 16/TP 16 Reseau - ping hote VM_1.md",
-    "Job 16/capture-10.png",
-    "Job 16/capture-09.png",
-    "Job 16/capture-08.png",
-    "Job 16/capture-07.png",
-    "Job 16/capture-06.png",
-    "Job 16/capture-05.png",
-    "Job 16/capture-04.png",
-    "Job 16/capture-03.png",
+    "Job 22/TP Snapshots VMware - sauvegarder et restaurer une VM.md",
+    "Job 23/TP Pare-feu - UFW sous Debian et Windows Defender.md",
+    "Job 19/TP Scripts - Partie 1 - Bash sous Debian.md",
+    "Job 21/TP_Debian_Utilisateurs_Permissions.md",
+    "Job 24",
+    "Job 23",
+    "Job 22",
+    "Job 19/TP Scripts - Partie 2 - Batch sous Windows.md",
+    "Job 20/Apache2 - VirtualHost port 443 HTTPS.md",
+    "Job 20/20-443-capture-04.png",
+    "Job 20/20-443-capture-03.png",
+    "Job 20/20-443-capture-02.png",
+    "Job 20/Apache2 - VirtualHost port 80.md",
+    "Job 20/20-capture-10.png",
+    "Job 17/TP2 Reseau VMware - Debian serveur et Windows 11.md",
+    "Job 20/20-capture-02.png.png",
+    "Job 20/20-capture-03.png.png",
+    "20-capture-03png.md",
     "Job 16/capture-02.png",
-    "Job 16/capture-01.png",
+    "Job 20/TP_Debian_Apache2.md",
+    "Job 18/TP3 SSH et SCP - Debian serveur.md",
+    "Job 21",
+    "Job 19/TP4 Scripts Bash et Batch.md",
+    "Job 20",
+    "Job 19",
+    "Job 19",
+    "Job 18/tp3-capture-08.png",
+    "Job 18/Capture d’écran du 2026-11-24 15-16-25.png",
+    "Job 18/tp3-capture-01.png",
+    "Job 18/TP Reseau VMware - Debian serveur et Windows 11_old.md",
+    "Job 17/TP3 SSH et SCP - Debian serveur.md",
+    "Job 18",
+    "Job 16/TP 16 Reseau - ping hote VM_1.md",
+    "Job 17/TP Reseau VMware - Debian serveur et Windows 11.md",
+    "Job 17/TP Reseau VMware - Debian serveur et Windows 11_old.md",
+    "Job 17",
+    "TP Reseau - ping hote VM_1.md",
     "Job 16",
     "Sans titre.md",
     "file:/home/chris/Téléchargements/TP Reseau - ping hote VM_1.md"
